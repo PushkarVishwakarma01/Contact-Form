@@ -1,0 +1,14 @@
+.navigation{
+  padding: 0 16px 0 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.navigation ul{
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  font-weight: 500;
+}
